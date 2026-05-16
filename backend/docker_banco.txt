@@ -1,0 +1,18 @@
+-criando banco de dados:
+docker run --name meu-postgres \
+-e POSTGRES_PASSWORD=1234 \
+-p 5432:5432 \
+-d postgres:14.23-trixie
+
+-verificar se esta rodando:
+docker ps
+
+-parar:
+docker stop meu-postgres
+
+-iniciar denovo:
+docker start meu-postgres
+
+-entrando no postgress:
+sudo docker exec -it meu-postgres psql -U postgres
+

@@ -1,0 +1,5 @@
+limpando cache:
+flutter clean
+
+instala:
+flutter pub get

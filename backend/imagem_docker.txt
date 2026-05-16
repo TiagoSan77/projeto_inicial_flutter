@@ -1,0 +1,5 @@
+-criando a imagem:
+docker build -t meu-backend .
+
+-ver imagens:
+docker images
